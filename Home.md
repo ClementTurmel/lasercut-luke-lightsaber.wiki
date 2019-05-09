@@ -17,12 +17,18 @@ Materials :
 * 6mm MDF pannel
 * 3mm diameter threaded rods
 * 3mm nuts
-* **TODO electronics**
+* plexyglass (for top ?)
+
+Electronics : 
+* nodeMCU ?
+* 18650 battery
+* wires
+* leds (RGB ?)
 
 Tools :
 * Laser cutting machine
 * optionally a 3D printer (for crystal, but you can use a real stone like quartz)
 * metal saw (for cutting rods)
-* **TODO Tools for electronics**
+* soldering iron
 
 
