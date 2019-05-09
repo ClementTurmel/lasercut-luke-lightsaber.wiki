@@ -17,10 +17,12 @@ Materials :
 * 6mm MDF pannel
 * 3mm diameter threaded rods
 * 3mm nuts
+* **TODO electronics**
 
 Tools :
 * Laser cutting machine
 * optionally a 3D printer (for crystal, but you can use a real stone like quartz)
 * metal saw (for cutting rods)
+* **TODO Tools for electronics**
 
 
