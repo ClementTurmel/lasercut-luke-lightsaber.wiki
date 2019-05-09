@@ -30,5 +30,3 @@ Tools :
 * optionally a 3D printer (for crystal, but you can use a real stone like quartz)
 * metal saw (for cutting rods)
 * soldering iron
-
-
