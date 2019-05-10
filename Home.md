@@ -24,6 +24,7 @@ Electronics :
 * 18650 battery
 * wires
 * leds (RGB ?)
+* interuptors
 
 Tools :
 * Laser cutting machine
