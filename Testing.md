@@ -5,4 +5,5 @@ I tried to use 6mm aluminum pipes as spacer for hidding threaded rod in crystal 
 I cut 3 pieces of pipe of 30mmm and place it between 3mm MDF, but it's realy difficult with a metal saw to cut perfectly clean pieces of aluminum.
 
 **Other solution** : using 3mm male/female screw spacer
+
 **Other second solution** : creating custom spacer with MDF
