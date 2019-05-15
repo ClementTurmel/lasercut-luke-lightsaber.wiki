@@ -14,3 +14,6 @@
    * 3W RGB leds ?
    * 5V RGB circle leds (8bits) ?
 
+* buttons : 
+   * square push button
+
