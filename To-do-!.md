@@ -10,7 +10,7 @@
    * adafruit feather (ESP8266) and prop maker feathingwing ?
 
 * leds : 
-   1W RGB leds ?
-   3W RGB leds ?
-   5V RGB circle leds (8bits) ?
+   * 1W RGB leds ?
+   * 3W RGB leds ?
+   * 5V RGB circle leds (8bits) ?
 
