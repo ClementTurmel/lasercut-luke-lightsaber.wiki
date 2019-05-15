@@ -2,4 +2,4 @@ For inspiration, i used [this blue print](http://image.noelshack.com/fichiers/20
 
 Dimensions have been adapted to use only 3mm and 6mm MDF so, parts can be bigger or smaller than original lightsaber, it's not a 100% dimensions replica. I maded the choice to use only 3mm and 6mm size for MDF to limit cost.
 
-For the inside of the lightsaber, I took a look for custom lightsaber on Instagram, pinterest but also youtube and twitter 
+For the inside of the lightsaber, I took a look for custom lightsaber on Instagram, [Pinterest](https://www.pinterest.fr/theClemaul/lightsaber/) but also youtube and twitter 
