@@ -20,11 +20,7 @@ Materials :
 * plexyglass (for top ?)
 
 Electronics : 
-* nodeMCU ?
-* 18650 battery
-* wires
-* leds (RGB ?)
-* interuptors
+* TODO
 
 Tools :
 * Laser cutting machine
