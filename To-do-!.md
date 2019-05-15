@@ -2,4 +2,4 @@
 
 ## Electronics :
 * Alimentation
- * * 18650 battery
+   * 18650 battery
