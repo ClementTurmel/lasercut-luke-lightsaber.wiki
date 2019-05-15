@@ -1,6 +1,6 @@
 ## The 'to do' list 
 
-## Electronics :
+### Electronics :
 * Alimentation :
    * 18650 battery (fit in top of lightsaber)
 
