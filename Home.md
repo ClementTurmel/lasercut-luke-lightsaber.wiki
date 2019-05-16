@@ -9,7 +9,7 @@ This project have for objective to create a "low cost" Luke Skywalker lightsaber
 By using cheap materials like [MDF](https://en.wikipedia.org/wiki/Medium-density_fibreboard), threaded rods and nuts.
 
 ### What will the saber do ?
-For the first version, this lightSaber will have a dedicated sliding compartment for a crystal. crystal will by illuminated by leds like the top of the lightsaber.
+For the first version, this lightSaber will have a dedicated sliding compartment for a crystal (crystal chamber). crystal will by illuminated by leds like the top of the lightsaber.
 
 ### What do I need ?
 Materials : 
