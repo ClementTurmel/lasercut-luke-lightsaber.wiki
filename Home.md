@@ -1,6 +1,8 @@
 # Lasercut Luke Lightsaber
 
-Welcome to the lasercut-luke-lightsater wiki!
+Welcome to the lasercut-luke-lightsater wiki! 
+
+**it's a 'in progress' project ! **
 
 ## project description
 
