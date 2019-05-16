@@ -16,7 +16,7 @@ MDF will be cut in a multitude of parts and will be stacked on top of each other
 For the first version, this lightSaber will have a dedicated sliding compartment for a crystal (crystal chamber). crystal will by illuminated by leds like the top of the lightsaber.
 
 ### What do I need ?
-Materials : 
+Raw materials : 
 * 3mm MDF pannel
 * 6mm MDF pannel
 * 3mm diameter threaded rods
@@ -31,3 +31,6 @@ Tools :
 * optionally a 3D printer (for crystal, but you can use a real stone like quartz)
 * metal saw (for cutting rods)
 * soldering iron
+
+Others : 
+* Wood glue
