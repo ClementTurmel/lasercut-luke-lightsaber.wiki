@@ -13,7 +13,12 @@ By using cheap materials like [MDF](https://en.wikipedia.org/wiki/Medium-density
 MDF will be cut in a multitude of parts and will be stacked on top of each other.
 
 ### What will the saber do ?
-For the first version, this lightSaber will have a dedicated sliding compartment for a crystal (crystal chamber). crystal will by illuminated by leds like the top of the lightsaber.
+
+**v1 :** For the first version, this lightSaber will have a dedicated sliding compartment for a crystal (crystal chamber). crystal will by illuminated by leds like the top of the lightsaber.
+
+**v2 : ** illuminated blade 
+
+**v3 :** sounds
 
 ### What do I need ?
 Raw materials : 
