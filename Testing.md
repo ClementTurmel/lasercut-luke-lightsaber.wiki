@@ -21,10 +21,10 @@ todo picture.
 
 Now how to diffuse light inside the quartz ?
 
-### Solution 1 : using 1w (or w3) leds (R,G,B,GND)
+### Solution 1 : using 1w (or w3) leds (R,G,B,GND) 4 wires
 * one top & one down of the crystal : That the solution I wanted to go first. Why two leds ? because only one a the bottom (or one at the top) did not diffused light in all the stone, so putting led at top and bottom could be a solution for uniform light diffusion. I also take lot of space to put two RGB led with heatsink (maybe think about removing it).
 
-* one at the back : This is the soltution i'm going througt because it get better light diffusion with one LED and we are not seeing directly the led (better for eyes)
+* one at the back : This is the soltution i'm going througt because it get better light diffusion with one LED and we are not seeing directly the led (better for eyes).
 
-
-### Solution 2 : 1 bit LED (5V, GND, in)
+### Solution 2 : 1 bit LED (5V, GND, in) 3 wires
+using a 1bit led (one led at back fo the crystal) may be easer for light animation using adafruit neopixel library 
