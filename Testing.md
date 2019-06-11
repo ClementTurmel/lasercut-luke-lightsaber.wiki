@@ -16,7 +16,15 @@ custom 3mm & 6mm spacer are currently in conception phase.
 
 ## Crystal Chamber:
 
-Like many custom lightsaber, crystal chambers have illuminated crystal kyber. Custom crystal chambers contains one or two crystals. I choose to have only one crystal inside of Mine. For the crystal I buy a quartz rock that a break in pieces and I have selected three pieces as potential crystal for my lightsaber.
-todo picture
+Like many custom lightsaber, crystal chambers have illuminated crystal kyber. Custom crystal chambers contains one or two crystals. I choose to have only one crystal inside of Mine. For the crystal I buy a quartz stone that a break in pieces and I have selected three pieces as potential crystal for my lightsaber.
+todo picture.
 
-### Solution 1 : 
+Now how to diffuse light inside the quartz ?
+
+### Solution 1 : using 1w (or w3) leds (R,G,B,GND)
+* one top & one down of the crystal : That the solution I wanted to go first. Why two leds ? because only one a the bottom (or one at the top) did not diffused light in all the stone, so putting led at top and bottom could be a solution for uniform light diffusion. I also take lot of space to put two RGB led with heatsink (maybe think about removing it).
+
+* one at the back : This is the soltution i'm going througt because it get better light diffusion with one LED and we are not seeing directly the led (better for eyes)
+
+
+### Solution 2 : 1 bit LED (5V, GND, in)
