@@ -16,7 +16,7 @@ MDF will be cut in a multitude of parts and will be stacked on top of each other
 
 **v1 :** For the first version, this lightSaber will have a dedicated sliding compartment for a crystal (crystal chamber). crystal will by illuminated by leds like the top of the lightsaber.
 
-**v2 : ** illuminated blade 
+**v2 :** illuminated blade 
 
 **v3 :** sounds
 
