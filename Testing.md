@@ -30,7 +30,7 @@ Now how to diffuse light inside the quartz ?
 * 1w or 3w leds are powerfull 
 
 **cons** : 
-* it need at least 4 wire (three to connected to the main board plus GND)
+* it need at least 4 wires (three to connected to the main board plus GND)
 * specific voltage, so we need resistors.
 * modify voltage in ouput of gpios for animations etc. (to check)
 * consumption
@@ -39,8 +39,8 @@ Now how to diffuse light inside the quartz ?
 using a 1bit led (one led at back fo the crystal) may be easer for light animation using adafruit neopixel library
 
 **advantages**: 
-* only three wire (5V, GND, in)
-* VCC and signal are 5 volts, so it's standard (or just using level shifter with a nodemcu)
+* only three wires (5V, GND, in)
+* VCC and signal are 5 volts, so it's standard (or just using level shifter with a nodemcu for 3.3v to 5v)
 * Neopixel Adafruit library can be used for animations
 * consumption 
 
