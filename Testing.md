@@ -1,4 +1,4 @@
-## Here is things I tried, but not realy statisfy with.
+## Here is things differents solutions I tried
 
 ## Spacers :
 
