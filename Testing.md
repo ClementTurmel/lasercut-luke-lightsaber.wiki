@@ -43,6 +43,7 @@ using a 1bit led (one led at back fo the crystal) may be easer for light animati
 * VCC and signal are 5 volts, so it's standard (or just using level shifter with a nodemcu for 3.3v to 5v)
 * Neopixel Adafruit library can be used for animations
 * consumption 
+* 1bit RBG led have a IN and a OUT. OUT can be used to connect the 8 RGB led circle at the top
 
 **cons** : 
 * less powerfull led ?  
