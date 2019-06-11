@@ -26,7 +26,7 @@ Now how to diffuse light inside the quartz ?
 
 * one at the back : This is the soltution i'm going througt because it get better light diffusion with one LED and we are not seeing directly the led (better for eyes).
 
-**advantages **: 
+**advantages**: 
 * 1w or 3w leds are powerfull 
 
 **cons** : 
@@ -38,7 +38,7 @@ Now how to diffuse light inside the quartz ?
 ### Solution 2 : 1 bit LED (5V, GND, in) 3 wires
 using a 1bit led (one led at back fo the crystal) may be easer for light animation using adafruit neopixel library
 
-**advantages **: 
+**advantages**: 
 * only three wire (5V, GND, in)
 * VCC and signal are 5 volts, so it's standard (or just using level shifter with a nodemcu)
 * Neopixel Adafruit library can be used for animations
