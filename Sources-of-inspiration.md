@@ -5,4 +5,4 @@ Dimensions have been adapted to use only 3mm and 6mm MDF so, parts can be bigger
 For the inside of the lightsaber, I took a look for custom lightsaber on Instagram, [Pinterest](https://www.pinterest.fr/theClemaul/lightsaber/) but also youtube and twitter 
 
 see also :
-[Slothfurnace's ROTJ Luke saber](https://www.therpf.com/forums/threads/slothfurnaces-rotj-luke-saber-crystal-chamber-detachable-blade.103755/)
+* [Slothfurnace's ROTJ Luke saber](https://www.therpf.com/forums/threads/slothfurnaces-rotj-luke-saber-crystal-chamber-detachable-blade.103755/)
