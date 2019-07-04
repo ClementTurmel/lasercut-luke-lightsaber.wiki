@@ -42,14 +42,14 @@ Raw materials :
 
 Electronics : 
 * **for v1 :** 
- * nodemcu (esp8266)
- * 5V RGB circle led
- * 5V RGB led
- * 18650 Battery
- * 18650 [UPS Module](https://en.wikipedia.org/wiki/Uninterruptible_power_supply)
- * level shifter
- * wires
- * interuptors
+  * nodemcu (esp8266)
+  * 5V RGB circle led
+  * 5V RGB led
+  * 18650 Battery
+  * 18650 [UPS Module](https://en.wikipedia.org/wiki/Uninterruptible_power_supply)
+  * level shifter
+  * wires
+  * interuptors
 
 
 Tools :
