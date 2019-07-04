@@ -41,7 +41,9 @@ Raw materials :
 * plexyglass (for top ?)
 
 Electronics : 
-* TODO
+* **for v1 :** 
+* * nodemcu (esp8266)
+
 
 Tools :
 * Laser cutting machine
