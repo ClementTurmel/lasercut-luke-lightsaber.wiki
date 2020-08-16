@@ -40,24 +40,22 @@ Raw materials :
 * 6mm MDF pannel
 * 3mm diameter threaded rods
 * 3mm nuts
-* plexyglass (for top ?)
 
 Electronics : 
-* **for v1 :** 
   * nodemcu (esp8266)
-  * 5V RGB circle led
   * 5V RGB led
   * 18650 Battery
   * 18650 [UPS Module](https://en.wikipedia.org/wiki/Uninterruptible_power_supply)
   * level shifter
   * wires
-  * interuptors
+  * switch interruptor
 
 
 Tools :
 * Laser cutting machine
 * optionally a 3D printer (for crystal, but you can use a real stone like quartz)
 * metal saw (for cutting rods)
+* metal lime (after cutting rods)
 * soldering iron
 
 Others : 
