@@ -53,6 +53,10 @@ Electronics :
   * wires
   * switch interruptor
 
+Code : 
+  * code is a simple http server, connected through local network using wifi
+  * Routes call be called to change LED Color, make it blink etc
+  * LED are controlled using Adafruit NeoPixels library
 
 Tools :
 * Laser cutting machine
