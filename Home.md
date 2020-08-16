@@ -26,11 +26,13 @@ MDF will be cut in a multitude of parts and will be stacked on top of each other
 
 ### What will the saber do ?
 
-**v1 :** For the first version, this lightSaber will have a dedicated sliding compartment for a crystal (crystal chamber). crystal will by illuminated by leds like the top of the lightsaber.
+**v1 :** For the first version, this lightSaber will have a dedicated sliding compartment for a crystal (crystal chamber). Kyber crystal will by illuminated by a led
 
-**v2 :** illuminated blade 
+**v2 :** like v1 +  illuminated top of lightsaber (+ illuminated blade ?) 
 
-**v3 :** sounds
+**v3 :** like v1/v2 + sounds
+
+## V1 Realisation :
 
 ### What do I need ?
 Raw materials : 
