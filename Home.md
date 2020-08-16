@@ -12,7 +12,7 @@
   </span>
 </div>
 
-Welcome to the lasercut-luke-lightsater wiki! 
+Welcome to the lasercut-luke-lightsater wiki! You can see [all pictures here](https://photos.app.goo.gl/FXmQZTaxZapih6p88) ! 
 
 **it's a 'in progress' project !**
 
