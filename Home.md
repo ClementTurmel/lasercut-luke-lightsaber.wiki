@@ -22,6 +22,10 @@ This project have for objective to create a "low cost" Luke Skywalker lightsaber
 
 Lightsaber will be a IoT object with a least one LED controlled through a web server. 
 
+See web page to manage light saber colors and blinking at this page (work in progress) : 
+
+https://clementturmel.github.io/lasercut-luke-lightsaber/code/pages/lightsaber.html
+
 ### How ?
 By using cheap materials like [MDF](https://en.wikipedia.org/wiki/Medium-density_fibreboard), threaded rods and nuts.
 
